@@ -336,7 +336,7 @@ an `@docs` MD sibling explaining the HTML contract and wiring.
 
 | Module                              | Replaces                                   | Why scaffolded |
 | ----------------------------------- | ------------------------------------------ | -------------- |
-| `src/js/cookie-consent.md`          | Weebly's "single global OK" cookie banner  | Pointer, not code — third-party embed consent is handled by the standalone [`@copperdesign/easy-cookie-consent`](https://github.com/copperdesign/easy-cookie-consent) package (click-to-load gate; iframe stays out of the DOM until consent; i18n EN/DE, optional global modal, MIT, ~6 KB, zero-dep). The doc carries the install + wiring recipe. |
+| `src/js/cookie-consent.md`          | Weebly's "single global OK" cookie banner  | A dependency in `package.json` and a pointer doc, not code — third-party embed consent is handled by the standalone [`@copperdesign/easy-cookie-consent`](https://github.com/copperdesign/easy-cookie-consent) package (click-to-load gate; iframe stays out of the DOM until consent; i18n EN/DE, optional global modal, MIT, ~6 KB, zero-dep). The doc carries the wiring recipe. |
 | `src/js/lightbox.js` + LESS         | Fancybox + jQuery                          | Dependency-free (no jQuery) drop-in on the *same* `rel="lightbox[group]"` HTML hook the Weebly theme used, so existing gallery markup works untouched. The chrome deny-list strips the Fancybox sprite assets at port time; this fills the gap. |
 
 To wire the lightbox up, add `import "./lightbox.js"` in `src/js/app.js`
